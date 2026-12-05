@@ -1,6 +1,6 @@
 # Sistema Bancario de Escritorio (Python · Tkinter · SQLite)
 
-![Interfaz principal del sistema bancario](docs/evidencias/03_retiro_350.png)?v=2
+![Interfaz principal del sistema bancario](docs/evidencias/03_retiro_350.png?v=2)
 
 ## Funcionalidades principales
 
