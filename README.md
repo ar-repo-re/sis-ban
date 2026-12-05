@@ -1,7 +1,5 @@
 # Sistema Bancario de Escritorio (Python · Tkinter · SQLite)
 
-![Interfaz principal del sistema bancario](docs/evidencias/03_retiro_350.png?v=2)
-
 ## Funcionalidades principales
 
 - **Apertura de cuentas**: valida que el nombre del titular esté completo (nombre y apellido, solo letras y espacios), asigna automáticamente un número de cuenta único secuencial (`0001`, `0002`, ...) e inicializa el saldo en `$0.00`.
