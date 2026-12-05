@@ -1,8 +1,6 @@
 # Sistema Bancario de Escritorio (Python · Tkinter · SQLite)
 
-Aplicación de escritorio desarrollada en **Python 3** con **Tkinter** y **SQLite** aplicando **Programación Orientada a Objetos (POO)** y separación en capas para el examen práctico final de la asignatura *Programación Orientada a Objetos*.
-
-![Interfaz principal del sistema bancario](docs/evidencias/03_retiro_350.png)
+![Interfaz principal del sistema bancario](docs/evidencias/03_retiro_350.png)?v=2
 
 ## Funcionalidades principales
 
